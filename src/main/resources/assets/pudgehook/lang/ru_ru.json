@@ -1,0 +1,20 @@
+{
+  "item.pudgehook.meat_hook": "Хук Пуджа",
+  "item.pudgehook.meat_hook.tooltip": "Q / ПКМ — хук летит до попадания: живых тянет к тебе, к блокам/предметам тянет тебя",
+  "entity.pudgehook.meat_hook": "Хук Пуджа",
+  "entity.pudgehook.requiem_wave": "Волна душ (Реквием)",
+  "entity.pudgehook.requiem_effect": "Реквием душ",
+  "key.category.pudgehook.category": "Хук Пуджа",
+  "key.pudgehook.cast_hook": "Бросить Хук Пуджа",
+  "key.pudgehook.cyber_jump": "Киберпрыжок (двойное нажатие)",
+  "key.pudgehook.requiem": "Реквием душ (R)",
+  "subtitle.pudgehook.cyber_jump": "Активация киберимпланта прыжка",
+  "subtitle.pudgehook.requiem_charge": "Чтение Реквиема душ",
+  "subtitle.pudgehook.requiem_release": "Высвобождение Реквиема душ",
+  "message.pudgehook.hook_hit": "§c§lFRESH MEAT! §r§7Поймал: %s",
+  "message.pudgehook.hook_kill": "§4§lFRESH MEAT! §r§cУбит хуком: %s",
+  "message.pudgehook.requiem_no_souls": "§cНет душ! Убивай мобов (или /souls set 25)",
+  "message.pudgehook.requiem_channel": "§4§lЧтение Реквиема... §6(%s душ)",
+  "message.pudgehook.requiem_cast": "§4§lREQUIEM OF SOULS!",
+  "message.pudgehook.requiem_cast_souls": "§4§lREQUIEM OF SOULS! §6%s душ §7• §c%s волн §7• §e%s урона"
+}

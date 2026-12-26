@@ -1,0 +1,20 @@
+{
+  "item.pudgehook.meat_hook": "Pudge's Meat Hook",
+  "item.pudgehook.meat_hook.tooltip": "Q / Right-click — flies until hit: pulls mobs to you, grapples you to blocks/objects",
+  "entity.pudgehook.meat_hook": "Meat Hook",
+  "entity.pudgehook.requiem_wave": "Requiem Soul Wave",
+  "entity.pudgehook.requiem_effect": "Requiem Effect",
+  "key.category.pudgehook.category": "Pudge's Meat Hook",
+  "key.pudgehook.cast_hook": "Cast Meat Hook",
+  "key.pudgehook.cyber_jump": "Cyber Jump (Double-Tap)",
+  "key.pudgehook.requiem": "Requiem of Souls (R)",
+  "subtitle.pudgehook.cyber_jump": "Cyberware Jump Boost",
+  "subtitle.pudgehook.requiem_charge": "Channeling Requiem of Souls",
+  "subtitle.pudgehook.requiem_release": "Requiem of Souls Unleashed",
+  "message.pudgehook.hook_hit": "§c§lFRESH MEAT! §r§7Hooked: %s",
+  "message.pudgehook.hook_kill": "§4§lFRESH MEAT! §r§cHook Kill: %s",
+  "message.pudgehook.requiem_no_souls": "§cNo souls! Kill mobs (or /souls set 25)",
+  "message.pudgehook.requiem_channel": "§4§lChanneling Requiem... §6(%s souls)",
+  "message.pudgehook.requiem_cast": "§4§lREQUIEM OF SOULS!",
+  "message.pudgehook.requiem_cast_souls": "§4§lREQUIEM OF SOULS! §6%s souls §7• §c%s waves §7• §e%s dmg"
+}

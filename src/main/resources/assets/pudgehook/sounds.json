@@ -1,0 +1,29 @@
+{
+  "cyber_jump": {
+    "subtitle": "subtitle.pudgehook.cyber_jump",
+    "sounds": [
+      {
+        "name": "pudgehook:cyber_jump",
+        "stream": false
+      }
+    ]
+  },
+  "requiem_charge": {
+    "subtitle": "subtitle.pudgehook.requiem_charge",
+    "sounds": [
+      {
+        "name": "pudgehook:requiem_charge",
+        "stream": false
+      }
+    ]
+  },
+  "requiem_release": {
+    "subtitle": "subtitle.pudgehook.requiem_release",
+    "sounds": [
+      {
+        "name": "pudgehook:requiem_release",
+        "stream": false
+      }
+    ]
+  }
+}
